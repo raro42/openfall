@@ -1,0 +1,44 @@
+{
+  "bind": "0.0.0.0",
+  "port": 8787,
+  "token": "change-me",
+  "channels": {
+    "log": { "enabled": true },
+    "telegram": {
+      "enabled": false,
+      "bot_token": "",
+      "chat_id": ""
+    },
+    "signal": {
+      "enabled": false,
+      "rest_url": "http://127.0.0.1:8080",
+      "from_number": "",
+      "recipients": []
+    },
+    "whatsapp": {
+      "enabled": false,
+      "token": "",
+      "phone_number_id": "",
+      "to": "",
+      "webhook_url": ""
+    },
+    "mail": {
+      "enabled": false,
+      "smtp_host": "",
+      "smtp_port": 587,
+      "starttls": true,
+      "ssl": false,
+      "user": "",
+      "password": "",
+      "from": "",
+      "to": ""
+    },
+    "sip": {
+      "enabled": false,
+      "host": "",
+      "port": 5060,
+      "user": "",
+      "webhook_url": ""
+    }
+  }
+}

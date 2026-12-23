@@ -1,0 +1,15 @@
+.toolchain/
+.DS_Store
+__pycache__/
+*.pyc
+gateway/data/
+gateway/config.json
+wear/local.properties
+wear/.gradle/
+wear/build/
+wear/app/build/
+wear/.idea/
+*.apk
+*.ap_
+*.iml
+.idea/
