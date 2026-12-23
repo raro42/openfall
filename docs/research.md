@@ -33,6 +33,9 @@ Source: https://developer.android.com/training/wearables/data/network-communicat
 
 A WiFi-only watch can run this POC if the user saves a WiFi network on the watch.
 
+The Redmi Watch 5 Active cannot run this POC. It uses HyperOS, Bluetooth only, and no third-party APK.
+See `docs/redmi-watch-5-active.md`.
+
 ## Toolchain fact
 
 Android Studio is the usual IDE.
