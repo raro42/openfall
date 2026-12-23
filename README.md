@@ -82,4 +82,4 @@ If a channel is enabled but empty, the gateway records a dry-run result.
 - Live channel delivery needs credentials. The first emulator test used the log channel only.
 - A physical watch still needs a field test. The emulator test is not a medical validation.
 
-See `docs/architecture.md`, `docs/research.md`, and `docs/real-device-test.md`.
+See `docs/architecture.md`, `docs/research.md`, `docs/real-device-test.md`, and `docs/install-from-url.md`.

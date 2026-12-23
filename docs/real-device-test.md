@@ -98,6 +98,8 @@ A sofa drop of the watch can test the sensor path. Do not stage a real person fa
 The log channel is enough for the first device test.
 To send Telegram, Signal, WhatsApp, mail, or SIP, edit `gateway/config.json`, enable the channel, and restart the gateway.
 
+A stock watch cannot install OpenFall by opening a URL. See `docs/install-from-url.md`.
+
 ## Common failures
 
 | Symptom | Likely cause |
